@@ -712,8 +712,15 @@
        ========================================================================= */
     const $ = (id) => document.getElementById(id);
     const appId = typeof __app_id !== 'undefined' ? __app_id : 'smart-attendance-prod';
-    const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
-
+  const firebaseConfig = {
+  apiKey: "AIzaSyA9R2ocFHYvvP6eeHv_O7MUNGW5NtVNiXs",
+  authDomain: "ksiu-smart-attendance.firebaseapp.com",
+  projectId: "ksiu-smart-attendance",
+  storageBucket: "ksiu-smart-attendance.firebasestorage.app",
+  messagingSenderId: "998140469272",
+  appId: "1:998140469272:web:0ee3d235b315b3adc4a36d",
+  measurementId: "G-SZCF6WTV2S"
+};
     let app = null, db = null, auth = null;
     let currentUser = null;
     let lang = 'en';
