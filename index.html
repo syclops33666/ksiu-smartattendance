@@ -392,19 +392,16 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-xs font-semibold text-[#5d6672] dark:text-[#9aa5b3] mb-1" data-i18n="fullName">Full Name</label>
-              <input id="stName" type="text" placeholder="e.g. Omar Taha" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[#f4f6f9] dark:bg-[#0f1318] border border-[#dde2e8] dark:border-[#2a313b] focus:outline-none focus:border-[#6e96ff]" />
+              <input id="stName" type="text" placeholder="e.g. Mark Tom" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[#f4f6f9] dark:bg-[#0f1318] border border-[#dde2e8] dark:border-[#2a313b] focus:outline-none focus:border-[#6e96ff]" />
             </div>
             <div>
               <label class="block text-xs font-semibold text-[#5d6672] dark:text-[#9aa5b3] mb-1" data-i18n="studentId">Student ID</label>
-              <input id="stId" type="text" inputmode="numeric" placeholder="e.g. 226105742" class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono bg-[#f4f6f9] dark:bg-[#0f1318] border border-[#dde2e8] dark:border-[#2a313b] focus:outline-none focus:border-[#6e96ff]" />
+              <input id="stId" type="text" inputmode="numeric" placeholder="e.g. 123456789 " class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono bg-[#f4f6f9] dark:bg-[#0f1318] border border-[#dde2e8] dark:border-[#2a313b] focus:outline-none focus:border-[#6e96ff]" />
             </div>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label class="block text-xs font-semibold text-[#5d6672] dark:text-[#9aa5b3] mb-1" data-i18n="univEmail">University Email</label>
-              <input id="stEmail" type="email" placeholder="student@university.edu" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[#f4f6f9] dark:bg-[#0f1318] border border-[#dde2e8] dark:border-[#2a313b] focus:outline-none focus:border-[#6e96ff]" />
-            </div>
+          <div class="grid grid-cols-1 gap-3">
+          
             <div>
               <label class="block text-xs font-semibold text-[#5d6672] dark:text-[#9aa5b3] mb-1" data-i18n="faculty">Faculty</label>
               <select id="stFaculty" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[#f4f6f9] dark:bg-[#0f1318] border border-[#dde2e8] dark:border-[#2a313b] focus:outline-none focus:border-[#6e96ff]">
@@ -1401,7 +1398,7 @@
       const code = $('stSessionCode').value.trim().toUpperCase();
       const name = $('stName').value.trim();
       const studentId = $('stId').value.trim();
-      const email = $('stEmail').value.trim();
+    const email = '';
       const faculty = $('stFaculty').value;
 
       if (!code || !name || !studentId) {
